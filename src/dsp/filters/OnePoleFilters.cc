@@ -1,3 +1,7 @@
+// Copyright (C) 2020, Valley Audio Soft, Dale Johnson.
+// Modified for Gorge by Daniel Majid Mirzakhani (2026).
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 #include "OnePoleFilters.hpp"
 #include <cassert>
 

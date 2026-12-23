@@ -57,5 +57,6 @@ Load the resulting `.nts1mkiiunit` file into Korg Kontrol Editor, then sync it t
 
 ## License
 
-This project is a port of Valley Audio's Plateau reverb and is released under the GNU General Public License v3.0 or later.
-See [LICENSE.md](LICENSE.md) for the distribution notice
+Derived from Valley Audio's Plateau reverb by Dale Johnson.
+Licensed under GNU GPL v3.0 or later. See [LICENSE.md](LICENSE.md) for
+copyright notices and [LICENSE-GPLv3.txt](LICENSE-GPLv3.txt) for the full license.

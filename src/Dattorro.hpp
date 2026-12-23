@@ -1,8 +1,10 @@
 //
 // Gorge Reverb / Dattorro plate implementation.
+// Derived from Valley Audio's Plateau reverb (ValleyRackFree).
+// Copyright (C) 2020, Valley Audio Soft, Dale Johnson.
 // Based on Jon Dattorro's 1997 reverb algorithm and adapted for this project.
-// Modified by Daniel Majid Mirzakhani.
-// Released under the GNU General Public License v3.0 or later.
+// Modified for Gorge by Daniel Majid Mirzakhani (2026).
+// SPDX-License-Identifier: GPL-3.0-or-later
 //
 
 #pragma once

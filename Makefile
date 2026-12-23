@@ -62,9 +62,9 @@ package: install
 	@echo Packaging $(UNIT_FILE) -\> $(PACKAGE)
 	@rm -f "$(PACKAGE)"
 	@if [ -f src/credits.txt ]; then \
-	  zip -q9 "$(PACKAGE)" "$(UNIT_FILE)" README.md LICENSE.md src/credits.txt; \
+	  zip -q9 "$(PACKAGE)" "$(UNIT_FILE)" README.md LICENSE.md LICENSE-GPLv3.txt src/credits.txt; \
 	 else \
-	  zip -q9 "$(PACKAGE)" "$(UNIT_FILE)" README.md LICENSE.md; \
+	  zip -q9 "$(PACKAGE)" "$(UNIT_FILE)" README.md LICENSE.md LICENSE-GPLv3.txt; \
 	fi
 	@zip -q9 -r "$(PACKAGE)" Makefile config.mk header.c reverb.h unit.cc wasm.cc src/ \
 	  --exclude "src/credits.txt" --exclude "src/.DS_Store" --exclude "*/.DS_Store"
