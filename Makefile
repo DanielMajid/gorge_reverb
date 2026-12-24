@@ -1,6 +1,6 @@
 PROJECT ?= Gorge
 MODULE ?= revfx
-VERSION ?= 1.0.4
+VERSION ?= 1.1.1
 PROJECT_ROOT := $(CURDIR)
 
 include config.mk

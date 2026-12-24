@@ -133,11 +133,11 @@ private:
     uint32_t modShapeUpdateCounter = 0U;
     static constexpr uint32_t modShapeUpdateInterval = 8U;
 
-    // Freeze Cross fade
+    // Freeze crossfade for the tank input and damping.
     bool frozen = false;
     float fade = 1.0f;
-    float fadeTime = 0.002f;
-    float fadeStep = 1.0f / (fadeTime * sampleRate);
+    static constexpr float freezeFadeSeconds = 0.002f;
+    float fadeStep = 1.0f / (freezeFadeSeconds * sampleRate);
     float fadeDir = 1.0f;
 
     TriSawLFO lfo1;

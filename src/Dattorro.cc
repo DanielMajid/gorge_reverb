@@ -55,8 +55,9 @@ void Dattorro1997Tank::process(const float leftIn, const float rightIn,
 
     decay = frozen ? 1.0f : decayParam;
 
-    leftSum += leftIn;
-    rightSum += rightIn;
+    // Fade out new input on both channels while the tank is frozen.
+    leftSum += leftIn * fade;
+    rightSum += rightIn * fade;
 
     leftApf1.input = leftSum;
     leftDelay1.input = leftApf1.process();
@@ -125,7 +126,7 @@ void Dattorro1997Tank::setSampleRate(const float newSampleRate) {
     sampleRate = sampleRate < 1.f ? 1.f : sampleRate;
     sampleRateScale = sampleRate / dattorroSampleRate;
 
-    fadeStep = 1.0f / sampleRate;
+    fadeStep = 1.0f / (freezeFadeSeconds * sampleRate);
 
     leftOutDCBlock.setSampleRate(sampleRate);
     rightOutDCBlock.setSampleRate(sampleRate);
